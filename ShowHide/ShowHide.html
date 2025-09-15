@@ -1,0 +1,34 @@
+<!-- Show/Hide password
+3) Input password field with a button to show/hide text. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Show and hide the password</title>
+    
+  </head>
+  <body>
+    <input type="text" id="password">
+    <button id="Btn">Click</button>
+
+    <script>
+    function showHide() { 
+        var botton=document.getElementById("Btn");
+        const pass=document.getElementById("password");
+        if(pass.type=="text"){
+            pass.type="password";
+            botton.innerHTML="Show";
+        }
+        else{
+            pass.type="text";
+            botton.innerHTML="Hide";
+        }
+        
+      }
+
+      document.getElementById("Btn").addEventListener("click", showHide);
+    </script>
+  </body>
+</html>
